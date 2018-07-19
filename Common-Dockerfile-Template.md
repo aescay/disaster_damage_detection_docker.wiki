@@ -2,7 +2,7 @@
 FROM python:3.6.5
 
 # Set labels for documentation and organization purposes
-LABEL maintainer="Name <email@site.com>"
+LABEL maintainer="Name <email@site.com>
 
 # Set the working directory to /app
 WORKDIR /app
