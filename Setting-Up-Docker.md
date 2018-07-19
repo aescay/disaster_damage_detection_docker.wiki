@@ -9,3 +9,9 @@ See common templates or view my [general template](https://github.com/aescay/dis
 
 ### Step 4: Build the Docker container
 `$ docker build -t <name> .`
+
+---
+## Additional setup for high performance computing clusters
+### Step 5: Upload to Github
+
+### Step 6: Create an Automated Build from your Github repo on [Docker Hub](hub.docker.com)
