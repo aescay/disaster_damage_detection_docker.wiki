@@ -14,4 +14,4 @@ See common templates or view my [general template](https://github.com/aescay/dis
 ## Additional setup for high performance computing clusters
 ### Step 5: Upload to Github
 
-### Step 6: Create an Automated Build from your Github repo on [Docker Hub](hub.docker.com)
+### Step 6: Create an Automated Build from your Github repo on [Docker Hub](https://hub.docker.com)
