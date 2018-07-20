@@ -36,3 +36,4 @@ if that crashes try tagging your image first:
   
 Download Image:  
 `$ docker pull <full_image_name>`
+
